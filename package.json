@@ -1,0 +1,17 @@
+{
+  "name": "phone-number-validator-api",
+  "version": "1.0.0",
+  "description": "Phone Number Validator & Formatter API (Cloudflare Worker)",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "libphonenumber-js": "^1.13.18"
+  },
+  "private": true
+}
